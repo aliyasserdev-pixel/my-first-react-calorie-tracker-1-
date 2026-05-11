@@ -1,0 +1,10 @@
+body {
+  display:  flex;
+  align-items: center;
+  justify-content: center;
+  font-family: sans-serif;
+}
+
+h1 {
+  margin-bottom: 4rem;
+}
